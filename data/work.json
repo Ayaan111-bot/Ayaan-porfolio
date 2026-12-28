@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "title": "Test",
+    "type": "photo",
+    "category": "architecture",
+    "image": "assets/work/bennecafe.in_1795874885_4040413758646292787_78388627559.jpg",
+    "caption": "Test"
+  }
+]
