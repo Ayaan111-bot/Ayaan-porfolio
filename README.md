@@ -6,18 +6,26 @@ A simple, mobile-friendly portfolio site for Ayaan Pouranik. It uses plain HTML,
 
 1. Open this folder in Visual Studio Code.
 2. In the file list on the left, open `index.html`.
-3. Right-click inside the page and choose **Open with Live Server** if that extension is installed. If you do not have Live Server, open `index.html` in your web browser instead.
+3. Right-click inside the page and choose **Open with Live Server** if that extension is installed. The work gallery loads its data from a JSON file, so it needs Live Server or the published website to preview correctly.
 4. The photos used by the site are in the `assets` folder. Keep that folder beside `index.html`.
 
 ## Publish with GitHub Pages
 
-The site files are prepared for the public repository [`Ayaan111-bot/Ayaan-porfolio`](https://github.com/Ayaan111-bot/Ayaan-porfolio), but the site is not live until the files have been pushed and GitHub Pages has been enabled. The public website includes the phone number, email address and portfolio photos, so anyone can view them.
+The site is live at [ayaan111-bot.github.io/Ayaan-porfolio](https://ayaan111-bot.github.io/Ayaan-porfolio/) and is published from the public repository [`Ayaan111-bot/Ayaan-porfolio`](https://github.com/Ayaan111-bot/Ayaan-porfolio). The public website includes the phone number, email address and portfolio photos, so anyone can view them.
 
-After pushing the files to the `main` branch, enable the website on GitHub:
+Updates pushed to the `main` branch are published automatically by GitHub Pages.
 
-1. Open the repository on GitHub and choose **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**, then select the `main` branch and `/ (root)` folder and choose **Save**.
-3. GitHub will show the live website address on that page after it finishes publishing.
+## Add a Reel or photo
+
+After the one-time Pages CMS connection is complete:
+
+1. Open [Pages CMS](https://app.pagescms.org) and sign in with GitHub.
+2. Open `Ayaan111-bot/Ayaan-porfolio`, then choose **Work gallery**.
+3. Add a new item, choose **Reel** or **Photo**, and fill in its title and category.
+4. Upload a photo or Reel cover. For Reels, paste the public Instagram or YouTube link into **Reel link**. For a photo, leave that field empty.
+5. Choose **Save**. Pages CMS commits the update to GitHub, and the website updates automatically after GitHub Pages finishes publishing.
+
+Use JPG, PNG or WebP images up to 5 MB. Upload a cover image for every Reel; the video itself stays on Instagram or YouTube.
 
 ## Changing your details
 

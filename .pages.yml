@@ -1,0 +1,59 @@
+media:
+  input: assets/work
+  output: assets/work
+  extensions: [jpg, jpeg, png, webp]
+  maxsize: 5MB
+
+content:
+  - name: work
+    label: Work gallery
+    type: file
+    path: data/work.json
+    list: true
+    fields:
+      - name: title
+        label: Project title
+        type: string
+        required: true
+      - name: type
+        label: Content type
+        type: select
+        required: true
+        options:
+          values:
+            - value: reel
+              label: Reel
+            - value: photo
+              label: Photo
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options:
+          values:
+            - value: architecture
+              label: Architecture
+            - value: interiors
+              label: Interiors
+            - value: cafe
+              label: Cafes & food
+            - value: hospitality
+              label: Hospitality
+            - value: wellness
+              label: Wellness
+            - value: other
+              label: Other
+      - name: image
+        label: Photo or Reel cover
+        type: image
+        required: true
+        options:
+          maxsize: 5MB
+          extensions: [jpg, jpeg, png, webp]
+      - name: caption
+        label: Short caption
+        type: text
+      - name: url
+        label: Reel link
+        type: string
+        description: Paste a public Instagram or YouTube Reel link. Leave blank for a photo.
