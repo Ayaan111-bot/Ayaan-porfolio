@@ -11,9 +11,9 @@ A simple, mobile-friendly portfolio site for Ayaan Pouranik. It uses plain HTML,
 
 ## Publish with GitHub Pages
 
-This site is hosted from the public repository [`Ayaan111-bot/Ayaan-porfolio`](https://github.com/Ayaan111-bot/Ayaan-porfolio). The public website includes the phone number, email address and portfolio photos, so anyone can view them.
+The site files are prepared for the public repository [`Ayaan111-bot/Ayaan-porfolio`](https://github.com/Ayaan111-bot/Ayaan-porfolio), but the site is not live until the files have been pushed and GitHub Pages has been enabled. The public website includes the phone number, email address and portfolio photos, so anyone can view them.
 
-To check or enable the website on GitHub:
+After pushing the files to the `main` branch, enable the website on GitHub:
 
 1. Open the repository on GitHub and choose **Settings → Pages**.
 2. Under **Build and deployment**, choose **Deploy from a branch**, then select the `main` branch and `/ (root)` folder and choose **Save**.
