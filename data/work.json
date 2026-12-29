@@ -49,5 +49,19 @@
     "type": "photo",
     "category": "hospitality",
     "image": "assets/work/WhatsApp Image 2026-11-27 at 4.25.37 PM.jpeg"
+  },
+  {
+    "title": "Graphite Design Studio ",
+    "type": "reel",
+    "category": "interiors",
+    "image": "assets/work/Capture.PNG",
+    "url": "https://www.instagram.com/reel/DgXeMHjTwbB/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+  },
+  {
+    "title": "Genesis Design Group ",
+    "type": "reel",
+    "category": "architecture",
+    "image": "assets/work/1.PNG",
+    "url": "https://www.instagram.com/reel/DdRDbHvzCUv/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
   }
 ]
