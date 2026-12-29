@@ -15,17 +15,13 @@ The site is live at [ayaan111-bot.github.io/Ayaan-porfolio](https://ayaan111-bot
 
 Updates pushed to the `main` branch are published automatically by GitHub Pages.
 
-## Add a Reel or photo
+## Manage the work gallery
 
-After the one-time Pages CMS connection is complete:
+Open the unlisted [creator dashboard](admin.html) locally, or visit `https://ayaan111-bot.github.io/Ayaan-porfolio/admin.html` after it has been published. The dashboard links straight to this repository in [Pages CMS](https://app.pagescms.org), where you sign in with GitHub and open **Work gallery**.
 
-1. Open [Pages CMS](https://app.pagescms.org) and sign in with GitHub.
-2. Open `Ayaan111-bot/Ayaan-porfolio`, then choose **Work gallery**.
-3. Add a new item, choose **Reel** or **Photo**, and fill in its title and category.
-4. Upload a photo or Reel cover. For Reels, paste the public Instagram or YouTube link into **Reel link**. For a photo, leave that field empty.
-5. Choose **Save**. Pages CMS commits the update to GitHub, and the website updates automatically after GitHub Pages finishes publishing.
+On the first visit, sign in with GitHub and authorize Pages CMS for this repository. Choose **New entry**, select **Reel** or **Photo**, and fill in the title, category and optional caption. Upload a JPG, PNG or WebP image up to 5 MB. For a Reel, upload its cover and paste the public Instagram or YouTube link; the video itself stays on Instagram or YouTube. Choose **Save** to commit the change. GitHub Pages publishes it to the public portfolio after deployment completes.
 
-Use JPG, PNG or WebP images up to 5 MB. Upload a cover image for every Reel; the video itself stays on Instagram or YouTube.
+The admin page is intentionally not linked from the public site and asks search engines not to index it. That is not a security boundary: actual editing is protected by Pages CMS account permissions. Keep Pages CMS project access and repository write access limited to your own account, and do not invite collaborators. Do not put a password or access token in this static website.
 
 ## Changing your details
 
