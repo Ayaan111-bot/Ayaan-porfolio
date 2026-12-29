@@ -24,5 +24,30 @@
     "category": "cafe",
     "image": "assets/work/Cover Image.png",
     "url": "https://www.instagram.com/reel/DgXcWiOoK1K/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+  },
+  {
+    "title": "The bhatura project",
+    "type": "reel",
+    "category": "cafe",
+    "image": "assets/work/delicious-indian-street-food-feast.jpg",
+    "url": "https://www.instagram.com/reel/DgPhVsiCLiX/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA=="
+  },
+  {
+    "title": "Vrisa hotel ",
+    "type": "photo",
+    "category": "hospitality",
+    "image": "assets/work/vrisahotel_1795240166_4035089422960922823_9612690425.jpg"
+  },
+  {
+    "title": "Rominus Pizza ",
+    "type": "photo",
+    "category": "cafe",
+    "image": "assets/work/WhatsApp Image 2026-11-20 at 6.23.51 PM.jpeg"
+  },
+  {
+    "title": "Skyworld hotel and resort ",
+    "type": "photo",
+    "category": "hospitality",
+    "image": "assets/work/WhatsApp Image 2026-11-27 at 4.25.37 PM.jpeg"
   }
 ]
